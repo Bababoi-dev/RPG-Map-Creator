@@ -9,12 +9,11 @@ Le projet contient :
 Ce README explique comment installer les dependances, compiler le projet et lancer l'application depuis zero.
 
 ## Auteurs
-
-- Ilyas Madane - 000584648
-- Hasna Houssa - 000561199
-- Marwa Gharbi - 000603700
-- Sebastian-Andrei Cioroianu - 000611894
-- Semizerero Tumaini - 000587548
+- Marwa Gharbi 
+- Ilyas Madane 
+- Hasna Houssa 
+- Sebastian-Andrei Cioroianu 
+- Semizerero Tumaini 
 
 ## 1. Installer les outils de compilation
 
