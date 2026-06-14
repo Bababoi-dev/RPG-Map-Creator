@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/sounds">
+        <file>res/sounds/canvas.mp3</file>
+        <file>res/sounds/chat_notification.mp3</file>
+    </qresource>
+</RCC>
